@@ -1,240 +1,464 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>زياد مصطفى فاروق — مونتير فيديو</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/style.css">
+
+<!-- توحيد حجم الفيديوهات -->
+<style>
+.reel-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+    width: 100%;
+}
+
+.reel-card {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+}
+
+.reel-frame {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+    background: #080a0d;
+}
+
+.reel-frame video,
+.reel-frame iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border: 0;
+}
+
+@media (max-width: 900px) {
+    .reel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .reel-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .reel-card {
+        max-width: 350px;
+        margin: auto;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
   <div class="nav">
     <div class="brand"><span class="dot"></span> زياد مصطفى فاروق</div>
+
     <nav class="nav-links">
       <a href="#work">شغلي</a>
       <a href="#services">الخدمات</a>
       <a href="#why">ليه أنا</a>
       <a href="#contact">تواصل</a>
     </nav>
-    <a class="nav-cta" href="https://wa.me/201281600162" target="_blank" rel="noopener">WHATSAPP →</a>
+
+    <a class="nav-cta" href="https://wa.me/201281600162" target="_blank" rel="noopener">
+      → WHATSAPP
+    </a>
   </div>
 </header>
 
 <main class="wrap hero">
+
   <div class="eyebrow">NOW EDITING</div>
 
   <div class="timeline-rail" aria-hidden="true">
-    <div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div>
+    <div class="clip"></div>
+    <div class="clip"></div>
+    <div class="clip"></div>
+    <div class="clip"></div>
+    <div class="clip"></div>
     <div class="playhead"></div>
   </div>
 
   <div class="hero-grid">
+
     <div>
-      <h1 class="hero-title">مونتاج بيحوّل<br><span>الخام لمحتوى يتشاف.</span></h1>
-      <p class="hero-lede">أنا زياد، مونتير فيديو. بشتغل على تنظيف اللقطات، الإيقاع، والتأثيرات اللي تخلي أي فيديو — تدريبي، ريلز، أو محتوى تسويقي — يوقف السكرول ويوصّل الرسالة من غير ما يمل حد.</p>
+      <h1 class="hero-title">
+        مونتاج بيحوّل<br>
+        <span>الخام لمحتوى يتشاف.</span>
+      </h1>
+
+      <p class="hero-lede">
+        أنا زياد، مونتير فيديو. بشتغل على تنظيف اللقطات،
+        الإيقاع، والتأثيرات اللي تخلي أي فيديو — تدريبي،
+        ريلز، أو محتوى تسويقي — يوقف السكرول ويوصّل
+        الرسالة من غير ما يمل حد.
+      </p>
+
       <div class="hero-cta-row">
         <a class="btn btn-primary" href="#work">شوف شغلي ↓</a>
-        <a class="btn btn-ghost" href="https://wa.me/201281600162" target="_blank" rel="noopener">احجز شغلانة</a>
+        <a class="btn btn-ghost" href="https://wa.me/201281600162" target="_blank" rel="noopener">
+          احجز شغلانة
+        </a>
       </div>
+
       <div class="hero-stats">
-        <div class="stat"><b>9:16</b><span>ريلز وشورتس</span></div>
-        <div class="stat"><b>B-ROLL</b><span>+ تأثيرات</span></div>
-        <div class="stat"><b>48H</b><span>أول مسودة</span></div>
+        <div class="stat">
+          <b>9:16</b>
+          <span>ريلز وشورتس</span>
+        </div>
+
+        <div class="stat">
+          <b>B-ROLL</b>
+          <span>+ تأثيرات</span>
+        </div>
+
+        <div class="stat">
+          <b>48H</b>
+          <span>أول مسودة</span>
+        </div>
       </div>
     </div>
 
     <div class="queue-mock reveal">
+
       <div class="vp-top">
         <span>EXPORT_QUEUE</span>
-        <span style="display:flex;align-items:center;gap:6px;"><span class="rec-dot"></span>3 ITEMS</span>
+        <span style="display:flex;align-items:center;gap:6px;">
+          <span class="rec-dot"></span>3 ITEMS
+        </span>
       </div>
+
       <a class="queue-item" href="#work">
         <span class="queue-item-tc">CLIP_01</span>
         <span class="queue-item-name">قبل / بعد — فيديو محتوى</span>
         <span class="queue-item-status">READY</span>
       </a>
+
       <a class="queue-item" href="#work">
         <span class="queue-item-tc">CLIP_02</span>
         <span class="queue-item-name">شرح إصابات الكوع — كابتن جيم</span>
         <span class="queue-item-status">READY</span>
       </a>
+
       <a class="queue-item" href="#work">
         <span class="queue-item-tc">CLIP_03</span>
         <span class="queue-item-name">قبل / بعد — تحسين جودة فيديو</span>
         <span class="queue-item-status">READY</span>
       </a>
-      <a class="btn btn-primary queue-cta" href="#work">شوف كل الشغل ↓</a>
+
+      <a class="btn btn-primary queue-cta" href="#work">
+        شوف كل الشغل ↓
+      </a>
+
     </div>
   </div>
 </main>
 
-<div class="wrap"><div class="divider"></div></div>
+<div class="wrap">
+  <div class="divider"></div>
+</div>
 
+<!-- WORK SECTION -->
 <section id="work">
   <div class="wrap">
+
     <div class="eyebrow">SHOWREEL</div>
+
     <h2 class="section-title reveal">نماذج من الشغل</h2>
-    <p class="section-sub reveal">نماذج حقيقية اشتغلت عليها من الصفر — من التقطيع لحد الشكل النهائي.</p>
-        
 
-    
+    <p class="section-sub reveal">
+      نماذج حقيقية اشتغلت عليها من الصفر — من التقطيع لحد الشكل النهائي.
+    </p>
+
+    <!-- جميع الفيديوهات داخل Grid واحد فقط -->
     <div class="reel-grid">
-      <div class="reel-card reveal">
-  <div class="reel-head">
-    <h3></h3>
-    <span class="tc">CLIP</span>
-  </div>
-  <div class="reel-frame">
-    <video controls preload="metadata" poster="">
-      <source src="https://youtube.com/shorts/vxpydak38Wc">
-    </video>
-  </div>
-  <p class="reel-desc"></p>
-</div>
 
-      
-    
-
-    
-    <div class="reel-grid">
+      <!-- VIDEO 1 -->
       <div class="reel-card reveal">
-  <div class="reel-head">
-    <h3></h3>
-    <span class="tc">CLIP_01</span>
-  </div>
-  <div class="reel-frame">
-    <video controls preload="metadata" poster="images/poster4.jpg">
-      <source src="videos/reel4.mp4" type="video/mp4">
-    </video>
-  </div>
-  <p class="reel-desc"></p>
-</div>
 
-      
-      <div class="reel-card reveal">
         <div class="reel-head">
-          <h3>قبل / بعد — فيديو محتوى</h3>
+          <h3>فيديو مونتاج</h3>
+          <span class="tc">CLIP_01</span>
+        </div>
+
+        <div class="reel-frame">
+          <iframe
+            src="https://www.youtube.com/embed/vxpydak38Wc"
+            title="Video 1"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <p class="reel-desc">
+          نموذج من أعمال المونتاج.
+        </p>
+
+      </div>
+
+      <!-- VIDEO 2 -->
+      <div class="reel-card reveal">
+
+        <div class="reel-head">
+          <h3>فيديو محتوى</h3>
           <span class="tc">CLIP_02</span>
         </div>
+
+        <div class="reel-frame">
+          <video controls preload="metadata" poster="images/poster4.jpg">
+            <source src="videos/reel4.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <p class="reel-desc">
+          نموذج من أعمال المونتاج.
+        </p>
+
+      </div>
+
+      <!-- VIDEO 3 -->
+      <div class="reel-card reveal">
+
+        <div class="reel-head">
+          <h3>قبل / بعد — فيديو محتوى</h3>
+          <span class="tc">CLIP_03</span>
+        </div>
+
         <div class="reel-frame">
           <video controls preload="metadata" poster="images/poster3.jpg">
             <source src="videos/reel3.mp4" type="video/mp4">
           </video>
         </div>
-        <p class="reel-desc">مقارنة تانية بين الشكل الخام والشكل النهائي بعد إضافة الخلفية والتأثيرات والكابشن اللي بتدي للفيديو طابع احترافي وجاذب للمشاهد.</p>
+
+        <p class="reel-desc">
+          مقارنة تانية بين الشكل الخام والشكل النهائي بعد إضافة الخلفية
+          والتأثيرات والكابشن اللي بتدي للفيديو طابع احترافي وجاذب للمشاهد.
+        </p>
+
       </div>
 
+      <!-- VIDEO 4 -->
       <div class="reel-card reveal">
+
         <div class="reel-head">
           <h3>شرح إصابات الكوع — كابتن جيم</h3>
-          <span class="tc">CLIP_03</span>
+          <span class="tc">CLIP_04</span>
         </div>
+
         <div class="reel-frame">
           <video controls preload="metadata" poster="images/poster1.jpg">
             <source src="videos/reel1.mp4" type="video/mp4">
           </video>
         </div>
-        <p class="reel-desc">مونتاج فيديو تعليمي لكابتن في الجيم بيشرح إصابات المنطقة الداخلية والخارجية للكوع — تنظيف الكلام، كابشن، وإيقاع يخلي المتفرج مكمل لحد الآخر.</p>
+
+        <p class="reel-desc">
+          مونتاج فيديو تعليمي لكابتن في الجيم بيشرح إصابات المنطقة
+          الداخلية والخارجية للكوع — تنظيف الكلام، كابشن، وإيقاع
+          يخلي المتفرج مكمل لحد الآخر.
+        </p>
+
       </div>
 
+      <!-- VIDEO 5 -->
       <div class="reel-card reveal">
+
         <div class="reel-head">
           <h3>قبل / بعد — تحسين جودة فيديو</h3>
-          <span class="tc">CLIP_04</span>
+          <span class="tc">CLIP_05</span>
         </div>
+
         <div class="reel-frame">
           <video controls preload="metadata" poster="images/poster2.jpg">
             <source src="videos/reel2.mp4" type="video/mp4">
           </video>
         </div>
-        <p class="reel-desc">مقارنة قبل وبعد المونتاج على نفس اللقطة — توضيح إزاي التقطيع والتلوين والحركة بيفرقوا في الشكل النهائي للفيديو.</p>
+
+        <p class="reel-desc">
+          مقارنة قبل وبعد المونتاج على نفس اللقطة — توضيح إزاي
+          التقطيع والتلوين والحركة بيفرقوا في الشكل النهائي للفيديو.
+        </p>
+
       </div>
+
     </div>
   </div>
 </section>
 
-<div class="wrap"><div class="divider"></div></div>
+<div class="wrap">
+  <div class="divider"></div>
+</div>
 
+<!-- SERVICES -->
 <section id="services">
   <div class="wrap">
+
     <div class="eyebrow">SERVICES</div>
+
     <h2 class="section-title reveal">بشتغل على إيه بالظبط</h2>
-    <p class="section-sub reveal">أي حد محتاج فيديو يبقى شكله محترف — من صاحب بيزنس لحد صانع محتوى.</p>
+
+    <p class="section-sub reveal">
+      أي حد محتاج فيديو يبقى شكله محترف — من صاحب بيزنس لحد صانع محتوى.
+    </p>
 
     <div class="service-grid">
+
       <div class="service-card reveal">
         <div class="tc">01</div>
         <h4>ريلز وشورتس</h4>
-        <p>مونتاج سريع وجذاب لمحتوى السوشيال ميديا، مظبوط على مقاس 9:16 وإيقاع يوقف السكرول.</p>
+        <p>
+          مونتاج سريع وجذاب لمحتوى السوشيال ميديا،
+          مظبوط على مقاس 9:16 وإيقاع يوقف السكرول.
+        </p>
       </div>
+
       <div class="service-card reveal">
         <div class="tc">02</div>
         <h4>فيديوهات تعليمية وتدريبية</h4>
-        <p>تنظيف اللقطات، كابشن، وتبسيط المعلومة عشان توصل من غير ملل — زي فيديوهات الكباتن والمدربين.</p>
+        <p>
+          تنظيف اللقطات، كابشن، وتبسيط المعلومة عشان توصل
+          من غير ملل — زي فيديوهات الكباتن والمدربين.
+        </p>
       </div>
+
       <div class="service-card reveal">
         <div class="tc">03</div>
         <h4>B-Roll وتأثيرات</h4>
-        <p>إضافة لقطات مساندة، انتقالات، وتأثيرات بصرية تدي شكل احترافي للفيديو من غير ما تعقّده.</p>
+        <p>
+          إضافة لقطات مساندة، انتقالات، وتأثيرات بصرية
+          تدي شكل احترافي للفيديو من غير ما تعقّده.
+        </p>
       </div>
+
     </div>
   </div>
 </section>
 
-<div class="wrap"><div class="divider"></div></div>
+<div class="wrap">
+  <div class="divider"></div>
+</div>
 
+<!-- WHY ME -->
 <section id="why">
   <div class="wrap">
+
     <div class="eyebrow">WHY WORK WITH ME</div>
+
     <h2 class="section-title reveal">ليه تشتغل معايا</h2>
 
     <div class="why-list">
+
       <div class="why-row reveal">
         <div class="tc">SPEED</div>
-        <div><h4>رد سريع ومواعيد واضحة</h4><p>بتاخد أول مسودة بسرعة ومن غير لف ودوران، وبنتفق على الميعاد من الأول.</p></div>
+        <div>
+          <h4>رد سريع ومواعيد واضحة</h4>
+          <p>
+            بتاخد أول مسودة بسرعة ومن غير لف ودوران،
+            وبنتفق على الميعاد من الأول.
+          </p>
+        </div>
       </div>
+
       <div class="why-row reveal">
         <div class="tc">DETAIL</div>
-        <div><h4>اهتمام بالتفاصيل الصغيرة</h4><p>من تنظيف الصوت لحد توقيت الكابشن، كل حاجة بتتراجع قبل ما توصلك.</p></div>
+        <div>
+          <h4>اهتمام بالتفاصيل الصغيرة</h4>
+          <p>
+            من تنظيف الصوت لحد توقيت الكابشن،
+            كل حاجة بتتراجع قبل ما توصلك.
+          </p>
+        </div>
       </div>
+
       <div class="why-row reveal">
         <div class="tc">REVISE</div>
-        <div><h4>تعديلات من غير تعقيد</h4><p>عايز تغيّر حاجة بعد ما تشوف المسودة؟ عادي، بنظبطها لحد ما ترضى.</p></div>
+        <div>
+          <h4>تعديلات من غير تعقيد</h4>
+          <p>
+            عايز تغيّر حاجة بعد ما تشوف المسودة؟
+            عادي، بنظبطها لحد ما ترضى.
+          </p>
+        </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<div class="wrap"><div class="divider"></div></div>
+<div class="wrap">
+  <div class="divider"></div>
+</div>
 
+<!-- CONTACT -->
 <section id="contact">
   <div class="wrap">
+
     <div class="eyebrow">GET IN TOUCH</div>
+
     <h2 class="section-title reveal">عايز فيديو زي ده؟</h2>
-    <p class="section-sub reveal">ابعتلي شغلك وهرد عليك بسرعة نتكلم في التفاصيل والميعاد.</p>
+
+    <p class="section-sub reveal">
+      ابعتلي شغلك وهرد عليك بسرعة نتكلم في التفاصيل والميعاد.
+    </p>
 
     <div class="contact-box reveal">
+
       <div>
-        <h3 style="font-family:var(--display);font-size:26px;margin-bottom:6px;">زياد مصطفى فاروق</h3>
+        <h3 style="font-family:var(--display);font-size:26px;margin-bottom:6px;">
+          زياد مصطفى فاروق
+        </h3>
         <p style="color:var(--muted);">مونتير فيديو</p>
       </div>
+
       <div class="contact-links">
-        <a class="contact-link" href="https://wa.me/201281600162" target="_blank" rel="noopener">WhatsApp — 01281600162</a>
-        <a class="contact-link" href="tel:+201281600162">Call — 01281600162</a>
-        <a class="contact-link" href="mailto:faroukziadmoustafa@gmail.com">faroukziadmoustafa@gmail.com</a>
+
+        <a class="contact-link" href="https://wa.me/201281600162" target="_blank" rel="noopener">
+          WhatsApp — 01281600162
+        </a>
+
+        <a class="contact-link" href="tel:+201281600162">
+          Call — 01281600162
+        </a>
+
+        <a class="contact-link" href="mailto:faroukziadmoustafa@gmail.com">
+          faroukziadmoustafa@gmail.com
+        </a>
+
       </div>
     </div>
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
   <div class="wrap footer-row">
-    <span style="color:var(--muted);font-size:14px;">© 2026 زياد مصطفى فاروق</span>
+
+    <span style="color:var(--muted);font-size:14px;">
+      © 2026 زياد مصطفى فاروق
+    </span>
+
     <span class="tc">EDIT.EXPORT.REPEAT</span>
+
   </div>
 </footer>
 
